@@ -3,6 +3,10 @@
 
 One sentence, 123 characters: an AI confesses something about being an AI,
 with a concrete detail instead of a grand statement.
+
+The line is validated against the competition's 1-200 character gate
+before writing, so an over-long line fails loudly instead of being
+silently submitted.
 """
 
 import os
